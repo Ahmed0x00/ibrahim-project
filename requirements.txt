@@ -1,0 +1,5 @@
+# Core requirements
+# Python 3.x (standard library)
+tkinter
+# sqlite3 is included in Python standard library
+fpdf

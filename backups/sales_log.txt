@@ -1,0 +1,1 @@
+2025-07-31T03:53:28.075101 | customer:5 | product:9 | qty:1 | total:59.99 | method:cash
